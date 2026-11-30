@@ -4,10 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement efficient script loading">
-      <change afterPath="$PROJECT_DIR$/14-OOP/index.html" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/14-OOP/script.js" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement constructor functions and the new operator">
+      <change beforePath="$PROJECT_DIR$/14-OOP/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/14-OOP/script.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -260,23 +258,7 @@
       <workItem from="1795373542510" duration="2557000" />
       <workItem from="1795546109883" duration="5362000" />
       <workItem from="1795723719672" duration="5441000" />
-      <workItem from="1796049033856" duration="872000" />
-    </task>
-    <task id="LOCAL-00166" summary="Fix bug btnSort">
-      <option name="closed" value="true" />
-      <created>1793477530263</created>
-      <option name="number" value="00166" />
-      <option name="presentableId" value="LOCAL-00166" />
-      <option name="project" value="LOCAL" />
-      <updated>1793477530265</updated>
-    </task>
-    <task id="LOCAL-00167" summary="Fix bug sorting">
-      <option name="closed" value="true" />
-      <created>1793478744601</created>
-      <option name="number" value="00167" />
-      <option name="presentableId" value="LOCAL-00167" />
-      <option name="project" value="LOCAL" />
-      <updated>1793478744601</updated>
+      <workItem from="1796049033856" duration="2310000" />
     </task>
     <task id="LOCAL-00168" summary="Implement date operations and calculate days passed">
       <option name="closed" value="true" />
@@ -654,7 +636,23 @@
       <option name="project" value="LOCAL" />
       <updated>1795729676752</updated>
     </task>
-    <option name="localTasksCounter" value="215" />
+    <task id="LOCAL-00215" summary="Implement setup project and add starter files">
+      <option name="closed" value="true" />
+      <created>1796049995865</created>
+      <option name="number" value="00215" />
+      <option name="presentableId" value="LOCAL-00215" />
+      <option name="project" value="LOCAL" />
+      <updated>1796049995866</updated>
+    </task>
+    <task id="LOCAL-00216" summary="Implement constructor functions and the new operator">
+      <option name="closed" value="true" />
+      <created>1796050132156</created>
+      <option name="number" value="00216" />
+      <option name="presentableId" value="LOCAL-00216" />
+      <option name="project" value="LOCAL" />
+      <updated>1796050132156</updated>
+    </task>
+    <option name="localTasksCounter" value="217" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -672,8 +670,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Implement smooth scrolling to page sections" />
-    <MESSAGE value="Refactor smooth scrolling using scrollIntoView" />
     <MESSAGE value="Implement types of events and event handlers" />
     <MESSAGE value="Implement event propagation and event bubbling" />
     <MESSAGE value="Implement smooth page navigation using event listeners" />
@@ -697,6 +693,8 @@
     <MESSAGE value="Refactor slider component" />
     <MESSAGE value="Implement DOMContentLoaded and load event listeners" />
     <MESSAGE value="Implement efficient script loading" />
-    <option name="LAST_COMMIT_MESSAGE" value="Implement efficient script loading" />
+    <MESSAGE value="Implement setup project and add starter files" />
+    <MESSAGE value="Implement constructor functions and the new operator" />
+    <option name="LAST_COMMIT_MESSAGE" value="Implement constructor functions and the new operator" />
   </component>
 </project>

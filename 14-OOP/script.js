@@ -27,3 +27,27 @@ const negin = new Person('Negin', 2008);
 console.log(negin);
 
 console.log(amir instanceof Person);
+
+///////////////////////////////////////
+// Prototypes
+console.log(Person.prototype);
+
+Person.prototype.calcAge = function () {
+  console.log(2026 - this.birthYear);
+};
+amir.calcAge();
+negin.calcAge();
+
+console.log(amir.__proto__);
+console.log(amir.__proto__ === Person.prototype);
+
+console.log(Person.prototype.isPrototypeOf(amir));
+console.log(Person.prototype.isPrototypeOf(negin));
+console.log(Person.prototype.isPrototypeOf(Person));
+
+// .prototypeOfLinkedObjects
+
+Person.prototype.species = 'Homo Sapiens';
+console.log(amir.species, mohamad.species);
+console.log(amir.hasOwnProperty('firstName'));
+console.log(amir.hasOwnProperty('species'));
