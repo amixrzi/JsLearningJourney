@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement constructor functions and the new operator">
+    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement prototypes">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/14-OOP/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/14-OOP/script.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -258,15 +259,7 @@
       <workItem from="1795373542510" duration="2557000" />
       <workItem from="1795546109883" duration="5362000" />
       <workItem from="1795723719672" duration="5441000" />
-      <workItem from="1796049033856" duration="2310000" />
-    </task>
-    <task id="LOCAL-00168" summary="Implement date operations and calculate days passed">
-      <option name="closed" value="true" />
-      <created>1793558235175</created>
-      <option name="number" value="00168" />
-      <option name="presentableId" value="LOCAL-00168" />
-      <option name="project" value="LOCAL" />
-      <updated>1793558235176</updated>
+      <workItem from="1796049033856" duration="3758000" />
     </task>
     <task id="LOCAL-00169" summary="Implement date formatting">
       <option name="closed" value="true" />
@@ -652,7 +645,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796050132156</updated>
     </task>
-    <option name="localTasksCounter" value="217" />
+    <task id="LOCAL-00217" summary="Implement prototypes">
+      <option name="closed" value="true" />
+      <created>1796052313047</created>
+      <option name="number" value="00217" />
+      <option name="presentableId" value="LOCAL-00217" />
+      <option name="project" value="LOCAL" />
+      <updated>1796052313047</updated>
+    </task>
+    <option name="localTasksCounter" value="218" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -670,7 +671,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Implement types of events and event handlers" />
     <MESSAGE value="Implement event propagation and event bubbling" />
     <MESSAGE value="Implement smooth page navigation using event listeners" />
     <MESSAGE value="Refactor page navigation using event delegation" />
@@ -695,6 +695,7 @@
     <MESSAGE value="Implement efficient script loading" />
     <MESSAGE value="Implement setup project and add starter files" />
     <MESSAGE value="Implement constructor functions and the new operator" />
-    <option name="LAST_COMMIT_MESSAGE" value="Implement constructor functions and the new operator" />
+    <MESSAGE value="Implement prototypes" />
+    <option name="LAST_COMMIT_MESSAGE" value="Implement prototypes" />
   </component>
 </project>

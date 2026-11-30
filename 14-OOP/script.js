@@ -51,3 +51,24 @@ Person.prototype.species = 'Homo Sapiens';
 console.log(amir.species, mohamad.species);
 console.log(amir.hasOwnProperty('firstName'));
 console.log(amir.hasOwnProperty('species'));
+
+///////////////////////////////////////
+// Prototypal Inheritance on Built-In Objects
+console.log(amir.__proto__);
+console.log(amir.__proto__.__proto__);
+console.log(amir.__proto__.__proto__.__proto__);
+
+console.dir(Person.prototype.constructor);
+
+const arr = [0, 0, 3, 6, 9, 9];
+console.log(arr.__proto__);
+console.log(arr.__proto__ === Array.prototype);
+console.log(arr.__proto__.__proto__);
+
+Array.prototype.unique = function () {
+  return [...new Set(this)];
+};
+console.log(arr.unique());
+
+const h1 = document.querySelector('h1');
+console.dir(x => x + 1);
