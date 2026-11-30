@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement prototypal inheritance on built-in objects">
+    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Complete challenge 1">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/14-OOP/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/14-OOP/script.js" afterDir="false" />
     </list>
@@ -259,15 +259,7 @@
       <workItem from="1795373542510" duration="2557000" />
       <workItem from="1795546109883" duration="5362000" />
       <workItem from="1795723719672" duration="5441000" />
-      <workItem from="1796049033856" duration="5032000" />
-    </task>
-    <task id="LOCAL-00170" summary="Implement localized date formatting with Intl.DateTimeFormat">
-      <option name="closed" value="true" />
-      <created>1793639097304</created>
-      <option name="number" value="00170" />
-      <option name="presentableId" value="LOCAL-00170" />
-      <option name="project" value="LOCAL" />
-      <updated>1793639097305</updated>
+      <workItem from="1796049033856" duration="6837000" />
     </task>
     <task id="LOCAL-00171" summary="Implement localized date formatting for account movements">
       <option name="closed" value="true" />
@@ -653,7 +645,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796057264331</updated>
     </task>
-    <option name="localTasksCounter" value="219" />
+    <task id="LOCAL-00219" summary="Complete challenge 1">
+      <option name="closed" value="true" />
+      <created>1796058717363</created>
+      <option name="number" value="00219" />
+      <option name="presentableId" value="LOCAL-00219" />
+      <option name="project" value="LOCAL" />
+      <updated>1796058717363</updated>
+    </task>
+    <option name="localTasksCounter" value="220" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -671,7 +671,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Implement smooth page navigation using event listeners" />
     <MESSAGE value="Refactor page navigation using event delegation" />
     <MESSAGE value="Implement DOM child element traversal" />
     <MESSAGE value="Implement DOM parent element traversal" />
@@ -696,6 +695,7 @@
     <MESSAGE value="Implement constructor functions and the new operator" />
     <MESSAGE value="Implement prototypes" />
     <MESSAGE value="Implement prototypal inheritance on built-in objects" />
-    <option name="LAST_COMMIT_MESSAGE" value="Implement prototypal inheritance on built-in objects" />
+    <MESSAGE value="Complete challenge 1" />
+    <option name="LAST_COMMIT_MESSAGE" value="Complete challenge 1" />
   </component>
 </project>

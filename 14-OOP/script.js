@@ -85,7 +85,7 @@ console.dir(x => x + 1);*/
 DATA CAR 1: 'BMW' going at 120 km/h
 DATA CAR 2: 'Mercedes' going at 95 km/h
 */
-const Car = function (make, speed) {
+/* const Car = function (make, speed) {
   this.make = make;
   this.speed = speed;
 };
@@ -108,4 +108,41 @@ bmw.brake();
 
 mercedes.accelerate();
 mercedes.brake();
-mercedes.brake();
+mercedes.brake();*/
+
+///////////////////////////////////////
+// ES6 Classes
+// class expression
+// const PersonCl = class {};
+
+// class declaration
+class PersonCl {
+  constructor(firstName, birthYear) {
+    this.firstName = firstName;
+    this.birthYear = birthYear;
+  }
+
+  // Methods will be added to .prototype property
+  calcAge() {
+    console.log(2026 - this.birthYear);
+  }
+
+  greet() {
+    console.log(`Hey ${this.firstName}`);
+  }
+}
+
+const nima = new PersonCl('Nima', 1998);
+console.log(nima);
+nima.calcAge();
+
+console.log(nima.__proto__ === PersonCl.prototype);
+
+// PersonCl.prototype.greet = function () {
+//   console.log(`Hey ${this.firstName}`);
+// };
+nima.greet();
+
+// 1. Classes are not hoisting
+// 2. Class are first-class citizen
+// 3. Classes are extended in strict mode
