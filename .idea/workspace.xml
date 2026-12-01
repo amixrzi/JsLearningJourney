@@ -4,8 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement ES6 Classes">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement Object.create">
       <change beforePath="$PROJECT_DIR$/14-OOP/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/14-OOP/script.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -260,31 +259,7 @@
       <workItem from="1795546109883" duration="5362000" />
       <workItem from="1795723719672" duration="5441000" />
       <workItem from="1796049033856" duration="7609000" />
-      <workItem from="1796150988235" duration="1236000" />
-    </task>
-    <task id="LOCAL-00172" summary="Implement Internationalizing Numbers">
-      <option name="closed" value="true" />
-      <created>1793732107422</created>
-      <option name="number" value="00172" />
-      <option name="presentableId" value="LOCAL-00172" />
-      <option name="project" value="LOCAL" />
-      <updated>1793732107424</updated>
-    </task>
-    <task id="LOCAL-00173" summary="Implement localized currency formatting for account movements">
-      <option name="closed" value="true" />
-      <created>1793735478635</created>
-      <option name="number" value="00173" />
-      <option name="presentableId" value="LOCAL-00173" />
-      <option name="project" value="LOCAL" />
-      <updated>1793735478635</updated>
-    </task>
-    <task id="LOCAL-00174" summary="Refactor currency formatting into a reusable function">
-      <option name="closed" value="true" />
-      <created>1793735979024</created>
-      <option name="number" value="00174" />
-      <option name="presentableId" value="LOCAL-00174" />
-      <option name="project" value="LOCAL" />
-      <updated>1793735979024</updated>
+      <workItem from="1796150988235" duration="4561000" />
     </task>
     <task id="LOCAL-00175" summary="Implement localized number formatting for account statistics">
       <option name="closed" value="true" />
@@ -654,7 +629,31 @@
       <option name="project" value="LOCAL" />
       <updated>1796061433615</updated>
     </task>
-    <option name="localTasksCounter" value="221" />
+    <task id="LOCAL-00221" summary="Implement setters and getters">
+      <option name="closed" value="true" />
+      <created>1796152295546</created>
+      <option name="number" value="00221" />
+      <option name="presentableId" value="LOCAL-00221" />
+      <option name="project" value="LOCAL" />
+      <updated>1796152295547</updated>
+    </task>
+    <task id="LOCAL-00222" summary="Implement static methods">
+      <option name="closed" value="true" />
+      <created>1796153358432</created>
+      <option name="number" value="00222" />
+      <option name="presentableId" value="LOCAL-00222" />
+      <option name="project" value="LOCAL" />
+      <updated>1796153358432</updated>
+    </task>
+    <task id="LOCAL-00223" summary="Implement Object.create">
+      <option name="closed" value="true" />
+      <created>1796154663342</created>
+      <option name="number" value="00223" />
+      <option name="presentableId" value="LOCAL-00223" />
+      <option name="project" value="LOCAL" />
+      <updated>1796154663343</updated>
+    </task>
+    <option name="localTasksCounter" value="224" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -672,9 +671,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Implement DOM child element traversal" />
-    <MESSAGE value="Implement DOM parent element traversal" />
-    <MESSAGE value="Implement DOM sibling element traversal" />
     <MESSAGE value="Implement tabbed component" />
     <MESSAGE value="Implement tabbed component" />
     <MESSAGE value="Implement navigation menu fade animation" />
@@ -697,6 +693,9 @@
     <MESSAGE value="Implement prototypal inheritance on built-in objects" />
     <MESSAGE value="Complete challenge 1" />
     <MESSAGE value="Implement ES6 Classes" />
-    <option name="LAST_COMMIT_MESSAGE" value="Implement ES6 Classes" />
+    <MESSAGE value="Implement setters and getters" />
+    <MESSAGE value="Implement static methods" />
+    <MESSAGE value="Implement Object.create" />
+    <option name="LAST_COMMIT_MESSAGE" value="Implement Object.create" />
   </component>
 </project>
