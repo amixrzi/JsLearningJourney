@@ -200,3 +200,28 @@ console.log(account.latest);
 
 account.latest = 50;
 console.log(account.movements);
+
+///////////////////////////////////////
+// Object.create
+
+const PersonProto = {
+  calcAge() {
+    console.log(2026 - this.birthYear);
+  },
+
+  init(firstName, birthYear) {
+    this.firstName = firstName;
+    this.birthYear = birthYear;
+  },
+};
+
+const mobina = Object.create(PersonProto);
+mobina.name = 'Mobina';
+mobina.birthYear = 2006;
+mobina.calcAge();
+
+console.log(mobina.__proto__ === PersonProto);
+
+const jamshid = Object.create(PersonProto);
+jamshid.init('Jamshid', 2007);
+jamshid.calcAge();
