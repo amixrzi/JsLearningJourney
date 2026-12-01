@@ -117,8 +117,8 @@ mercedes.brake();*/
 
 // class declaration
 class PersonCl {
-  constructor(firstName, birthYear) {
-    this.firstName = firstName;
+  constructor(fullName, birthYear) {
+    this.fullName = fullName;
     this.birthYear = birthYear;
   }
 
@@ -128,13 +128,28 @@ class PersonCl {
   }
 
   greet() {
-    console.log(`Hey ${this.firstName}`);
+    console.log(`Hey ${this.fullName}`);
+  }
+
+  get age() {
+    return 2026 - this.birthYear;
+  }
+
+  // set a property is already exists
+  set fullName(name) {
+    if (name.includes(' ')) this._fullName = name;
+    else alert(`${name} is not full name`);
+  }
+
+  get fullName() {
+    return this._fullName;
   }
 }
 
-const nima = new PersonCl('Nima', 1998);
+const nima = new PersonCl('Nima Rezaei', 1998);
 console.log(nima);
 nima.calcAge();
+console.log(nima.age);
 
 console.log(nima.__proto__ === PersonCl.prototype);
 
@@ -146,3 +161,25 @@ nima.greet();
 // 1. Classes are not hoisting
 // 2. Class are first-class citizen
 // 3. Classes are extended in strict mode
+
+const patrick = new PersonCl('Patrick Jane', 1985);
+
+///////////////////////////////////////
+// Setters and Getters
+const account = {
+  owner: 'Amir',
+  movements: [100, 200, 300, 120],
+
+  get latest() {
+    return this.movements.slice(-1).pop();
+  },
+
+  set latest(mov) {
+    this.movements.push(mov);
+  },
+};
+
+console.log(account.latest);
+
+account.latest = 50;
+console.log(account.movements);
