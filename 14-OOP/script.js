@@ -2,7 +2,7 @@
 
 ///////////////////////////////////////
 // Constructor Functions and the new Operator
-/*const Person = function (firstName, birthYear) {
+const Person = function (firstName, birthYear) {
   // Instance properties
   this.firstName = firstName;
   this.birthYear = birthYear;
@@ -26,7 +26,15 @@ console.log(mohamad);
 const negin = new Person('Negin', 2008);
 console.log(negin);
 
-console.log(amir instanceof Person);*/
+console.log(amir instanceof Person);
+
+Person.hey = function () {
+  console.log(`Hey there 👋`);
+  console.log(this);
+};
+
+Person.hey();
+// negin.hey();
 
 ///////////////////////////////////////
 // Prototypes
@@ -122,6 +130,7 @@ class PersonCl {
     this.birthYear = birthYear;
   }
 
+  // Instance methods
   // Methods will be added to .prototype property
   calcAge() {
     console.log(2026 - this.birthYear);
@@ -144,6 +153,12 @@ class PersonCl {
   get fullName() {
     return this._fullName;
   }
+
+  // Static method
+  static hey() {
+    console.log(`Hey there 👋`);
+    console.log(this);
+  }
 }
 
 const nima = new PersonCl('Nima Rezaei', 1998);
@@ -163,6 +178,8 @@ nima.greet();
 // 3. Classes are extended in strict mode
 
 const patrick = new PersonCl('Patrick Jane', 1985);
+
+PersonCl.hey();
 
 ///////////////////////////////////////
 // Setters and Getters
