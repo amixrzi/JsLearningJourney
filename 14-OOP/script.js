@@ -2,7 +2,7 @@
 
 ///////////////////////////////////////
 // Constructor Functions and the new Operator
-const Person = function (firstName, birthYear) {
+/*const Person = function (firstName, birthYear) {
   // Instance properties
   this.firstName = firstName;
   this.birthYear = birthYear;
@@ -34,7 +34,7 @@ Person.hey = function () {
 };
 
 Person.hey();
-// negin.hey();
+// negin.hey(); */
 
 ///////////////////////////////////////
 // Prototypes
@@ -124,7 +124,7 @@ mercedes.brake();*/
 // const PersonCl = class {};
 
 // class declaration
-class PersonCl {
+/* class PersonCl {
   constructor(fullName, birthYear) {
     this.fullName = fullName;
     this.birthYear = birthYear;
@@ -179,11 +179,11 @@ nima.greet();
 
 const patrick = new PersonCl('Patrick Jane', 1985);
 
-PersonCl.hey();
+PersonCl.hey();*/
 
 ///////////////////////////////////////
 // Setters and Getters
-const account = {
+/*const account = {
   owner: 'Amir',
   movements: [100, 200, 300, 120],
 
@@ -199,12 +199,12 @@ const account = {
 console.log(account.latest);
 
 account.latest = 50;
-console.log(account.movements);
+console.log(account.movements);*/
 
 ///////////////////////////////////////
 // Object.create
 
-const PersonProto = {
+/*const PersonProto = {
   calcAge() {
     console.log(2026 - this.birthYear);
   },
@@ -224,12 +224,12 @@ console.log(mobina.__proto__ === PersonProto);
 
 const jamshid = Object.create(PersonProto);
 jamshid.init('Jamshid', 2007);
-jamshid.calcAge();
+jamshid.calcAge();*/
 
 ///////////////////////////////////////
 // Coding Challenge #2
 
-class CarCl {
+/*class CarCl {
   constructor(make, speed) {
     this.make = make;
     this.speed = speed;
@@ -259,4 +259,40 @@ ford.accelerate();
 ford.break();
 ford.speedUS;
 ford.speedUS = 50;
-console.log(ford);
+console.log(ford);*/
+
+///////////////////////////////////////
+// Inheritance Between "Classes": Constructor Functions
+const Person = function (firstName, birthYear) {
+  this.firstName = firstName;
+  this.birthYear = birthYear;
+};
+
+Person.prototype.calcAge = function () {
+  console.log(2026 - this.birthYear);
+};
+
+const Student = function (firstName, birthYear, course) {
+  Person.call(this, firstName, birthYear);
+  this.course = course;
+};
+
+// Linking prototype
+Student.prototype = Object.create(Person.prototype);
+
+Student.prototype.introduce = function () {
+  console.log(`My name is ${this.firstName} and I study ${this.course}`);
+};
+
+const mike = new Student('Mike', 2000, 'Computer Science');
+mike.introduce();
+mike.calcAge();
+
+console.log(mike.__proto__);
+console.log(mike.__proto__.__proto__);
+
+console.log(mike instanceof Student);
+console.log(mike instanceof Person);
+
+Student.prototype.constructor = Student;
+console.dir(Student.prototype.constructor);

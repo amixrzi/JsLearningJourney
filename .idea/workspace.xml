@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement Object.create">
+    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Complete Challenge 2">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/14-OOP/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/14-OOP/script.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -259,15 +260,8 @@
       <workItem from="1795546109883" duration="5362000" />
       <workItem from="1795723719672" duration="5441000" />
       <workItem from="1796049033856" duration="7609000" />
-      <workItem from="1796150988235" duration="4561000" />
-    </task>
-    <task id="LOCAL-00175" summary="Implement localized number formatting for account statistics">
-      <option name="closed" value="true" />
-      <created>1793736550438</created>
-      <option name="number" value="00175" />
-      <option name="presentableId" value="LOCAL-00175" />
-      <option name="project" value="LOCAL" />
-      <updated>1793736550438</updated>
+      <workItem from="1796150988235" duration="4922000" />
+      <workItem from="1796236907355" duration="791000" />
     </task>
     <task id="LOCAL-00176" summary="Implement setTimeout">
       <option name="closed" value="true" />
@@ -653,7 +647,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796154663343</updated>
     </task>
-    <option name="localTasksCounter" value="224" />
+    <task id="LOCAL-00224" summary="Complete Challenge 2">
+      <option name="closed" value="true" />
+      <created>1796155990158</created>
+      <option name="number" value="00224" />
+      <option name="presentableId" value="LOCAL-00224" />
+      <option name="project" value="LOCAL" />
+      <updated>1796155990158</updated>
+    </task>
+    <option name="localTasksCounter" value="225" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -671,7 +673,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Implement tabbed component" />
     <MESSAGE value="Implement tabbed component" />
     <MESSAGE value="Implement navigation menu fade animation" />
     <MESSAGE value="Refactor navigation menu fade animation using bind" />
@@ -696,6 +697,7 @@
     <MESSAGE value="Implement setters and getters" />
     <MESSAGE value="Implement static methods" />
     <MESSAGE value="Implement Object.create" />
-    <option name="LAST_COMMIT_MESSAGE" value="Implement Object.create" />
+    <MESSAGE value="Complete Challenge 2" />
+    <option name="LAST_COMMIT_MESSAGE" value="Complete Challenge 2" />
   </component>
 </project>
