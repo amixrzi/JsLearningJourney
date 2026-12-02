@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Complete Challenge 3">
+    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement inheritance between ES6 classes">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/14-OOP/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/14-OOP/script.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -260,15 +261,7 @@
       <workItem from="1795723719672" duration="5441000" />
       <workItem from="1796049033856" duration="7609000" />
       <workItem from="1796150988235" duration="4922000" />
-      <workItem from="1796236907355" duration="3932000" />
-    </task>
-    <task id="LOCAL-00178" summary="Implement setInterval">
-      <option name="closed" value="true" />
-      <created>1793821985192</created>
-      <option name="number" value="00178" />
-      <option name="presentableId" value="LOCAL-00178" />
-      <option name="project" value="LOCAL" />
-      <updated>1793821985192</updated>
+      <workItem from="1796236907355" duration="5145000" />
     </task>
     <task id="LOCAL-00179" summary="Implement challenge 01">
       <option name="closed" value="true" />
@@ -654,7 +647,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796239818133</updated>
     </task>
-    <option name="localTasksCounter" value="227" />
+    <task id="LOCAL-00227" summary="Implement inheritance between ES6 classes">
+      <option name="closed" value="true" />
+      <created>1796241287802</created>
+      <option name="number" value="00227" />
+      <option name="presentableId" value="LOCAL-00227" />
+      <option name="project" value="LOCAL" />
+      <updated>1796241287802</updated>
+    </task>
+    <option name="localTasksCounter" value="228" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -672,7 +673,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Refactor navigation menu fade animation using bind" />
     <MESSAGE value="Implement sticky navigation" />
     <MESSAGE value="Implement intersection observer API" />
     <MESSAGE value="Implement sticky navigation with intersection observer API" />
@@ -697,6 +697,7 @@
     <MESSAGE value="Complete Challenge 2" />
     <MESSAGE value="Implement inheritance between constructor functions" />
     <MESSAGE value="Complete Challenge 3" />
-    <option name="LAST_COMMIT_MESSAGE" value="Complete Challenge 3" />
+    <MESSAGE value="Implement inheritance between ES6 classes" />
+    <option name="LAST_COMMIT_MESSAGE" value="Implement inheritance between ES6 classes" />
   </component>
 </project>
