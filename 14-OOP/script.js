@@ -263,6 +263,7 @@ console.log(ford);*/
 
 ///////////////////////////////////////
 // Inheritance Between "Classes": Constructor Functions
+
 /* const Person = function (firstName, birthYear) {
   this.firstName = firstName;
   this.birthYear = birthYear;
@@ -309,7 +310,7 @@ DATA CAR 1: 'Tesla' going at 120 km/h, with a charge of 23%
 
 GOOD LUCK 😀
 */
-const Car = function (make, speed) {
+/*const Car = function (make, speed) {
   this.make = make;
   this.speed = speed;
 };
@@ -346,4 +347,61 @@ const tesla = new EV('Tesla', 120, 23);
 tesla.chargeBattery(60);
 tesla.accelerate();
 tesla.brake();
-tesla.accelerate();
+tesla.accelerate();*/
+
+///////////////////////////////////////
+// Inheritance Between "Classes": ES6 Classes
+
+class PersonCl {
+  constructor(fullName, birthYear) {
+    this.fullName = fullName;
+    this.birthYear = birthYear;
+  }
+
+  calcAge() {
+    console.log(2026 - this.birthYear);
+  }
+
+  greet() {
+    console.log(`Hey ${this.fullName}`);
+  }
+
+  get age() {
+    return 2026 - this.birthYear;
+  }
+
+  set fullName(name) {
+    if (name.includes(' ')) this._fullName = name;
+    else alert(`${name} is not full name`);
+  }
+
+  get fullName() {
+    return this._fullName;
+  }
+
+  static hey() {
+    console.log(`Hey there 👋`);
+  }
+}
+
+class StudentCl extends PersonCl {
+  constructor(fullName, birthYear, course) {
+    // Always need happen first!
+    super(fullName, birthYear);
+    this.course = course;
+  }
+
+  introduce() {
+    console.log(`My name is ${this.fullName} and I study ${this.course}`);
+  }
+
+  calcAge() {
+    console.log(
+      `I'm ${2026 - this.birthYear} years old, but as a student I feel more like ${2026 - this.birthYear + 10}`,
+    );
+  }
+}
+
+const martha = new StudentCl('Martha Jones', 2005, 'Computer Science');
+martha.introduce();
+martha.calcAge();

@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement inheritance between constructor functions">
+    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Complete Challenge 3">
       <change beforePath="$PROJECT_DIR$/14-OOP/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/14-OOP/script.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -260,15 +260,7 @@
       <workItem from="1795723719672" duration="5441000" />
       <workItem from="1796049033856" duration="7609000" />
       <workItem from="1796150988235" duration="4922000" />
-      <workItem from="1796236907355" duration="2888000" />
-    </task>
-    <task id="LOCAL-00177" summary="Implement loan approval simulation with setTimeout">
-      <option name="closed" value="true" />
-      <created>1793821547147</created>
-      <option name="number" value="00177" />
-      <option name="presentableId" value="LOCAL-00177" />
-      <option name="project" value="LOCAL" />
-      <updated>1793821547147</updated>
+      <workItem from="1796236907355" duration="3932000" />
     </task>
     <task id="LOCAL-00178" summary="Implement setInterval">
       <option name="closed" value="true" />
@@ -654,7 +646,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796237719828</updated>
     </task>
-    <option name="localTasksCounter" value="226" />
+    <task id="LOCAL-00226" summary="Complete Challenge 3">
+      <option name="closed" value="true" />
+      <created>1796239818133</created>
+      <option name="number" value="00226" />
+      <option name="presentableId" value="LOCAL-00226" />
+      <option name="project" value="LOCAL" />
+      <updated>1796239818133</updated>
+    </task>
+    <option name="localTasksCounter" value="227" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -672,7 +672,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Implement navigation menu fade animation" />
     <MESSAGE value="Refactor navigation menu fade animation using bind" />
     <MESSAGE value="Implement sticky navigation" />
     <MESSAGE value="Implement intersection observer API" />
@@ -697,6 +696,7 @@
     <MESSAGE value="Implement Object.create" />
     <MESSAGE value="Complete Challenge 2" />
     <MESSAGE value="Implement inheritance between constructor functions" />
-    <option name="LAST_COMMIT_MESSAGE" value="Implement inheritance between constructor functions" />
+    <MESSAGE value="Complete Challenge 3" />
+    <option name="LAST_COMMIT_MESSAGE" value="Complete Challenge 3" />
   </component>
 </project>
