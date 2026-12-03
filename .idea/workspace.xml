@@ -4,7 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement inheritance between classes using Object.create">
+    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement another class example">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/14-OOP/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/14-OOP/script.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -260,15 +261,8 @@
       <workItem from="1795723719672" duration="5441000" />
       <workItem from="1796049033856" duration="7609000" />
       <workItem from="1796150988235" duration="4922000" />
-      <workItem from="1796236907355" duration="5879000" />
-    </task>
-    <task id="LOCAL-00180" summary="Implement a countdown timer">
-      <option name="closed" value="true" />
-      <created>1793910512017</created>
-      <option name="number" value="00180" />
-      <option name="presentableId" value="LOCAL-00180" />
-      <option name="project" value="LOCAL" />
-      <updated>1793910512017</updated>
+      <workItem from="1796236907355" duration="6006000" />
+      <workItem from="1796328217002" duration="604000" />
     </task>
     <task id="LOCAL-00181" summary="Implement setup project and add starter files">
       <option name="closed" value="true" />
@@ -654,7 +648,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796242414022</updated>
     </task>
-    <option name="localTasksCounter" value="229" />
+    <task id="LOCAL-00229" summary="Implement another class example">
+      <option name="closed" value="true" />
+      <created>1796243321357</created>
+      <option name="number" value="00229" />
+      <option name="presentableId" value="LOCAL-00229" />
+      <option name="project" value="LOCAL" />
+      <updated>1796243321358</updated>
+    </task>
+    <option name="localTasksCounter" value="230" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -672,7 +674,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Implement intersection observer API" />
     <MESSAGE value="Implement sticky navigation with intersection observer API" />
     <MESSAGE value="Implement reveal section" />
     <MESSAGE value="Fixing a small scrolling bug" />
@@ -697,6 +698,7 @@
     <MESSAGE value="Complete Challenge 3" />
     <MESSAGE value="Implement inheritance between ES6 classes" />
     <MESSAGE value="Implement inheritance between classes using Object.create" />
-    <option name="LAST_COMMIT_MESSAGE" value="Implement inheritance between classes using Object.create" />
+    <MESSAGE value="Implement another class example" />
+    <option name="LAST_COMMIT_MESSAGE" value="Implement another class example" />
   </component>
 </project>
