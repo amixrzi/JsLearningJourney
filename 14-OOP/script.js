@@ -511,14 +511,17 @@ class Account {
   // Public interface (API)
   getMovements() {
     return this.#movements;
+    // Not chainable
   }
 
   deposit(val) {
     this.#movements.push(val);
+    return this;
   }
 
   withdraw(val) {
     this.deposit(-val);
+    return this;
   }
 
   #approveLoan(val) {
@@ -531,6 +534,7 @@ class Account {
       this.deposit(val);
       console.log(`Loan approved`);
     }
+    return this;
   }
 
   static #test() {
@@ -545,3 +549,13 @@ console.log(acc1);
 
 // console.log(acc1.#movements);
 // acc1.#test;
+
+const movements = acc1
+  .deposit(800)
+  .withdraw(169)
+  .withdraw(58)
+  .requestLoan(25000)
+  .withdraw(4000)
+  .getMovements();
+
+console.log(movements);
