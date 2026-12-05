@@ -4,9 +4,8 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement encapsulation with private class fields and methods">
+    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement method chaining">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/14-OOP/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/14-OOP/script.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -262,15 +261,8 @@
       <workItem from="1796049033856" duration="7609000" />
       <workItem from="1796150988235" duration="4922000" />
       <workItem from="1796236907355" duration="6006000" />
-      <workItem from="1796328217002" duration="1296000" />
-    </task>
-    <task id="LOCAL-00182" summary="Fix default form submission when opening modal">
-      <option name="closed" value="true" />
-      <created>1793997998906</created>
-      <option name="number" value="00182" />
-      <option name="presentableId" value="LOCAL-00182" />
-      <option name="project" value="LOCAL" />
-      <updated>1793997998906</updated>
+      <workItem from="1796328217002" duration="1501000" />
+      <workItem from="1796498117665" duration="836000" />
     </task>
     <task id="LOCAL-00183" summary="Refactor modal event listeners using forEach">
       <option name="closed" value="true" />
@@ -656,7 +648,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796328842966</updated>
     </task>
-    <option name="localTasksCounter" value="231" />
+    <task id="LOCAL-00231" summary="Implement method chaining">
+      <option name="closed" value="true" />
+      <created>1796329706782</created>
+      <option name="number" value="00231" />
+      <option name="presentableId" value="LOCAL-00231" />
+      <option name="project" value="LOCAL" />
+      <updated>1796329706782</updated>
+    </task>
+    <option name="localTasksCounter" value="232" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -674,7 +674,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Implement reveal section" />
     <MESSAGE value="Fixing a small scrolling bug" />
     <MESSAGE value="Implement lazy loading images" />
     <MESSAGE value="Implement slider component with navigation controls" />
@@ -699,6 +698,7 @@
     <MESSAGE value="Implement inheritance between classes using Object.create" />
     <MESSAGE value="Implement another class example" />
     <MESSAGE value="Implement encapsulation with private class fields and methods" />
-    <option name="LAST_COMMIT_MESSAGE" value="Implement encapsulation with private class fields and methods" />
+    <MESSAGE value="Implement method chaining" />
+    <option name="LAST_COMMIT_MESSAGE" value="Implement method chaining" />
   </component>
 </project>
