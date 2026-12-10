@@ -4,9 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement geolocation API">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/15-Mapty/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/15-Mapty/index.html" afterDir="false" />
+    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement Map Display Using Leaflet">
       <change beforePath="$PROJECT_DIR$/15-Mapty/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/15-Mapty/script.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -267,15 +265,7 @@
       <workItem from="1796498117665" duration="1186000" />
       <workItem from="1796671604626" duration="1083000" />
       <workItem from="1796759680303" duration="1758000" />
-      <workItem from="1796904854328" duration="1839000" />
-    </task>
-    <task id="LOCAL-00186" summary="Implement delete elements">
-      <option name="closed" value="true" />
-      <created>1794342277351</created>
-      <option name="number" value="00186" />
-      <option name="presentableId" value="LOCAL-00186" />
-      <option name="project" value="LOCAL" />
-      <updated>1794342277352</updated>
+      <workItem from="1796904854328" duration="3329000" />
     </task>
     <task id="LOCAL-00187" summary="Implement DOM styling and computed style manipulation">
       <option name="closed" value="true" />
@@ -661,7 +651,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796761793290</updated>
     </task>
-    <option name="localTasksCounter" value="235" />
+    <task id="LOCAL-00235" summary="Implement Map Display Using Leaflet">
+      <option name="closed" value="true" />
+      <created>1796907339945</created>
+      <option name="number" value="00235" />
+      <option name="presentableId" value="LOCAL-00235" />
+      <option name="project" value="LOCAL" />
+      <updated>1796907339946</updated>
+    </task>
+    <option name="localTasksCounter" value="236" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -679,7 +677,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Implement slider component with navigation controls" />
     <MESSAGE value="Implement slider navigation with keyboard arrow keys" />
     <MESSAGE value="Implement slider pagination with clickable navigation dots" />
     <MESSAGE value="Refactor slider component" />
@@ -704,6 +701,7 @@
     <MESSAGE value="Complete Challenge 4" />
     <MESSAGE value="Implement setup project and add starter files" />
     <MESSAGE value="Implement geolocation API" />
-    <option name="LAST_COMMIT_MESSAGE" value="Implement geolocation API" />
+    <MESSAGE value="Implement Map Display Using Leaflet" />
+    <option name="LAST_COMMIT_MESSAGE" value="Implement Map Display Using Leaflet" />
   </component>
 </project>
