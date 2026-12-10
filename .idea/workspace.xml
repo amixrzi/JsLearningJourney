@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement map marker display">
+    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement workout input form">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/15-Mapty/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/15-Mapty/script.js" afterDir="false" />
     </list>
@@ -266,15 +266,7 @@
       <workItem from="1796498117665" duration="1186000" />
       <workItem from="1796671604626" duration="1083000" />
       <workItem from="1796759680303" duration="1758000" />
-      <workItem from="1796904854328" duration="5128000" />
-    </task>
-    <task id="LOCAL-00188" summary="Implement DOM attribute manipulation and data attribute access">
-      <option name="closed" value="true" />
-      <created>1794515297260</created>
-      <option name="number" value="00188" />
-      <option name="presentableId" value="LOCAL-00188" />
-      <option name="project" value="LOCAL" />
-      <updated>1794515297260</updated>
+      <workItem from="1796904854328" duration="9348000" />
     </task>
     <task id="LOCAL-00189" summary="Implement DOM class manipulation using classList">
       <option name="closed" value="true" />
@@ -660,7 +652,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796909647482</updated>
     </task>
-    <option name="localTasksCounter" value="237" />
+    <task id="LOCAL-00237" summary="Implement workout input form">
+      <option name="closed" value="true" />
+      <created>1796911680072</created>
+      <option name="number" value="00237" />
+      <option name="presentableId" value="LOCAL-00237" />
+      <option name="project" value="LOCAL" />
+      <updated>1796911680072</updated>
+    </task>
+    <option name="localTasksCounter" value="238" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -678,7 +678,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Refactor slider component" />
     <MESSAGE value="Implement DOMContentLoaded and load event listeners" />
     <MESSAGE value="Implement efficient script loading" />
     <MESSAGE value="Implement constructor functions and the new operator" />
@@ -703,6 +702,7 @@
     <MESSAGE value="Implement map display using leaflet" />
     <MESSAGE value="Implement map marker display" />
     <MESSAGE value="Implement map display using leaflet" />
-    <option name="LAST_COMMIT_MESSAGE" value="Implement map display using leaflet" />
+    <MESSAGE value="Implement workout input form" />
+    <option name="LAST_COMMIT_MESSAGE" value="Implement workout input form" />
   </component>
 </project>
