@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Refactor project architecture">
+    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement workout data management classes">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/15-Mapty/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/15-Mapty/script.js" afterDir="false" />
     </list>
@@ -266,15 +266,8 @@
       <workItem from="1796498117665" duration="1186000" />
       <workItem from="1796671604626" duration="1083000" />
       <workItem from="1796759680303" duration="1758000" />
-      <workItem from="1796904854328" duration="12618000" />
-    </task>
-    <task id="LOCAL-00190" summary="Implement scrolling to page sections">
-      <option name="closed" value="true" />
-      <created>1794597500743</created>
-      <option name="number" value="00190" />
-      <option name="presentableId" value="LOCAL-00190" />
-      <option name="project" value="LOCAL" />
-      <updated>1794597500744</updated>
+      <workItem from="1796904854328" duration="13228000" />
+      <workItem from="1796994922223" duration="5353000" />
     </task>
     <task id="LOCAL-00191" summary="Implement smooth scrolling to page sections">
       <option name="closed" value="true" />
@@ -660,7 +653,15 @@
       <option name="project" value="LOCAL" />
       <updated>1796927548363</updated>
     </task>
-    <option name="localTasksCounter" value="239" />
+    <task id="LOCAL-00239" summary="Implement workout data management classes">
+      <option name="closed" value="true" />
+      <created>1796932339942</created>
+      <option name="number" value="00239" />
+      <option name="presentableId" value="LOCAL-00239" />
+      <option name="project" value="LOCAL" />
+      <updated>1796932339942</updated>
+    </task>
+    <option name="localTasksCounter" value="240" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -678,7 +679,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Implement efficient script loading" />
     <MESSAGE value="Implement constructor functions and the new operator" />
     <MESSAGE value="Implement prototypes" />
     <MESSAGE value="Implement prototypal inheritance on built-in objects" />
@@ -703,6 +703,7 @@
     <MESSAGE value="Implement map display using leaflet" />
     <MESSAGE value="Implement workout input form" />
     <MESSAGE value="Refactor project architecture" />
-    <option name="LAST_COMMIT_MESSAGE" value="Refactor project architecture" />
+    <MESSAGE value="Implement workout data management classes" />
+    <option name="LAST_COMMIT_MESSAGE" value="Implement workout data management classes" />
   </component>
 </project>
