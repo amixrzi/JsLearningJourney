@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement new workout creation">
+    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement workout rendering">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/15-Mapty/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/15-Mapty/script.js" afterDir="false" />
     </list>
@@ -268,15 +268,7 @@
       <workItem from="1796759680303" duration="1758000" />
       <workItem from="1796904854328" duration="13228000" />
       <workItem from="1796994922223" duration="5669000" />
-      <workItem from="1797099453940" duration="2601000" />
-    </task>
-    <task id="LOCAL-00192" summary="Refactor smooth scrolling using scrollIntoView">
-      <option name="closed" value="true" />
-      <created>1794597844536</created>
-      <option name="number" value="00192" />
-      <option name="presentableId" value="LOCAL-00192" />
-      <option name="project" value="LOCAL" />
-      <updated>1794597844536</updated>
+      <workItem from="1797099453940" duration="5064000" />
     </task>
     <task id="LOCAL-00193" summary="Implement types of events and event handlers">
       <option name="closed" value="true" />
@@ -662,7 +654,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797001107450</updated>
     </task>
-    <option name="localTasksCounter" value="241" />
+    <task id="LOCAL-00241" summary="Implement workout rendering">
+      <option name="closed" value="true" />
+      <created>1797102209094</created>
+      <option name="number" value="00241" />
+      <option name="presentableId" value="LOCAL-00241" />
+      <option name="project" value="LOCAL" />
+      <updated>1797102209094</updated>
+    </task>
+    <option name="localTasksCounter" value="242" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -680,7 +680,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Implement prototypes" />
     <MESSAGE value="Implement prototypal inheritance on built-in objects" />
     <MESSAGE value="Complete challenge 1" />
     <MESSAGE value="Implement ES6 Classes" />
@@ -705,6 +704,7 @@
     <MESSAGE value="Refactor project architecture" />
     <MESSAGE value="Implement workout data management classes" />
     <MESSAGE value="Implement new workout creation" />
-    <option name="LAST_COMMIT_MESSAGE" value="Implement new workout creation" />
+    <MESSAGE value="Implement workout rendering" />
+    <option name="LAST_COMMIT_MESSAGE" value="Implement workout rendering" />
   </component>
 </project>
