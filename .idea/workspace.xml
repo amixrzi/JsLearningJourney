@@ -4,7 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement local storage" />
+    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Fix workout click error before map loads">
+      <change beforePath="$PROJECT_DIR$/15-Mapty/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/15-Mapty/script.js" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -266,15 +268,7 @@
       <workItem from="1796904854328" duration="13228000" />
       <workItem from="1796994922223" duration="5669000" />
       <workItem from="1797099453940" duration="6465000" />
-      <workItem from="1797140061494" duration="2557000" />
-    </task>
-    <task id="LOCAL-00195" summary="Implement smooth page navigation using event listeners">
-      <option name="closed" value="true" />
-      <created>1794850595374</created>
-      <option name="number" value="00195" />
-      <option name="presentableId" value="LOCAL-00195" />
-      <option name="project" value="LOCAL" />
-      <updated>1794850595374</updated>
+      <workItem from="1797140061494" duration="2948000" />
     </task>
     <task id="LOCAL-00196" summary="Refactor page navigation using event delegation">
       <option name="closed" value="true" />
@@ -660,7 +654,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797142478297</updated>
     </task>
-    <option name="localTasksCounter" value="244" />
+    <task id="LOCAL-00244" summary="Fix workout click error before map loads">
+      <option name="closed" value="true" />
+      <created>1797142766911</created>
+      <option name="number" value="00244" />
+      <option name="presentableId" value="LOCAL-00244" />
+      <option name="project" value="LOCAL" />
+      <updated>1797142766911</updated>
+    </task>
+    <option name="localTasksCounter" value="245" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -678,7 +680,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Implement ES6 Classes" />
     <MESSAGE value="Implement setters and getters" />
     <MESSAGE value="Implement static methods" />
     <MESSAGE value="Implement Object.create" />
@@ -703,6 +704,7 @@
     <MESSAGE value="Implement workout rendering" />
     <MESSAGE value="Implement map navigation on workout click" />
     <MESSAGE value="Implement local storage" />
-    <option name="LAST_COMMIT_MESSAGE" value="Implement local storage" />
+    <MESSAGE value="Fix workout click error before map loads" />
+    <option name="LAST_COMMIT_MESSAGE" value="Fix workout click error before map loads" />
   </component>
 </project>

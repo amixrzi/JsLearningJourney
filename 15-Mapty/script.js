@@ -56,9 +56,9 @@ class Cycling extends Workout {
   }
 }
 
+// Test data
 // const run1 = new Running([29, -12], 4.8, 21, 190);
 // const cycling1 = new Cycling([29, -12], 27, 98, 654);
-// console.log(run1, cycling1);
 
 //////////////////////////////////////
 // APPLICATION
@@ -294,12 +294,8 @@ class App {
 
   _getLocalStorage() {
     const data = JSON.parse(localStorage.getItem('workouts'));
-    console.log(data);
-
     if (!data) return;
-
     this.#workouts = data;
-
     this.#workouts.forEach(work => {
       this._renderWorkout(work);
     });
