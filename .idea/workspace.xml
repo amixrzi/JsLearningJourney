@@ -4,10 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement map navigation on workout click">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/15-Mapty/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/15-Mapty/script.js" afterDir="false" />
-    </list>
+    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement local storage" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -269,15 +266,7 @@
       <workItem from="1796904854328" duration="13228000" />
       <workItem from="1796994922223" duration="5669000" />
       <workItem from="1797099453940" duration="6465000" />
-      <workItem from="1797140061494" duration="2222000" />
-    </task>
-    <task id="LOCAL-00194" summary="Implement event propagation and event bubbling">
-      <option name="closed" value="true" />
-      <created>1794848976816</created>
-      <option name="number" value="00194" />
-      <option name="presentableId" value="LOCAL-00194" />
-      <option name="project" value="LOCAL" />
-      <updated>1794848976816</updated>
+      <workItem from="1797140061494" duration="2557000" />
     </task>
     <task id="LOCAL-00195" summary="Implement smooth page navigation using event listeners">
       <option name="closed" value="true" />
@@ -663,7 +652,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797107395495</updated>
     </task>
-    <option name="localTasksCounter" value="243" />
+    <task id="LOCAL-00243" summary="Implement local storage">
+      <option name="closed" value="true" />
+      <created>1797142478296</created>
+      <option name="number" value="00243" />
+      <option name="presentableId" value="LOCAL-00243" />
+      <option name="project" value="LOCAL" />
+      <updated>1797142478297</updated>
+    </task>
+    <option name="localTasksCounter" value="244" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -681,7 +678,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Complete challenge 1" />
     <MESSAGE value="Implement ES6 Classes" />
     <MESSAGE value="Implement setters and getters" />
     <MESSAGE value="Implement static methods" />
@@ -706,6 +702,7 @@
     <MESSAGE value="Implement new workout creation" />
     <MESSAGE value="Implement workout rendering" />
     <MESSAGE value="Implement map navigation on workout click" />
-    <option name="LAST_COMMIT_MESSAGE" value="Implement map navigation on workout click" />
+    <MESSAGE value="Implement local storage" />
+    <option name="LAST_COMMIT_MESSAGE" value="Implement local storage" />
   </component>
 </project>
