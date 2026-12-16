@@ -4,7 +4,10 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Clean up debug logs" />
+    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement setup project and add starter files">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/16-Asynchronous/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/16-Asynchronous/script.js" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -84,11 +87,11 @@
       <recent name="D:\js-learning-journey\01-Fundamentals-Part-1" />
     </key>
     <key name="MoveFile.RECENT_KEYS">
+      <recent name="D:\js-learning-journey\16-Asynchronous" />
       <recent name="D:\js-learning-journey\15-Mapty" />
       <recent name="D:\js-learning-journey\13-Advanced-DOM-Bankist" />
       <recent name="D:\js-learning-journey\12-Numbers-Dates-Timers-Bankist" />
       <recent name="D:\js-learning-journey\11-Arrays-Bankist" />
-      <recent name="D:\js-learning-journey\10-Functions" />
     </key>
   </component>
   <component name="SharedIndexes">
@@ -267,14 +270,7 @@
       <workItem from="1796994922223" duration="5669000" />
       <workItem from="1797099453940" duration="6465000" />
       <workItem from="1797140061494" duration="3070000" />
-    </task>
-    <task id="LOCAL-00197" summary="Implement DOM child element traversal">
-      <option name="closed" value="true" />
-      <created>1794946289940</created>
-      <option name="number" value="00197" />
-      <option name="presentableId" value="LOCAL-00197" />
-      <option name="project" value="LOCAL" />
-      <updated>1794946289940</updated>
+      <workItem from="1797447558537" duration="1387000" />
     </task>
     <task id="LOCAL-00198" summary="Implement DOM parent element traversal">
       <option name="closed" value="true" />
@@ -660,7 +656,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797143087291</updated>
     </task>
-    <option name="localTasksCounter" value="246" />
+    <task id="LOCAL-00246" summary="Implement setup project and add starter files">
+      <option name="closed" value="true" />
+      <created>1797447714444</created>
+      <option name="number" value="00246" />
+      <option name="presentableId" value="LOCAL-00246" />
+      <option name="project" value="LOCAL" />
+      <updated>1797447714444</updated>
+    </task>
+    <option name="localTasksCounter" value="247" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -689,7 +693,6 @@
     <MESSAGE value="Implement encapsulation with private class fields and methods" />
     <MESSAGE value="Implement method chaining" />
     <MESSAGE value="Complete Challenge 4" />
-    <MESSAGE value="Implement setup project and add starter files" />
     <MESSAGE value="Implement geolocation API" />
     <MESSAGE value="Implement map display using leaflet" />
     <MESSAGE value="Implement map marker display" />
@@ -703,6 +706,7 @@
     <MESSAGE value="Implement local storage" />
     <MESSAGE value="Fix workout click error before map loads" />
     <MESSAGE value="Clean up debug logs" />
-    <option name="LAST_COMMIT_MESSAGE" value="Clean up debug logs" />
+    <MESSAGE value="Implement setup project and add starter files" />
+    <option name="LAST_COMMIT_MESSAGE" value="Implement setup project and add starter files" />
   </component>
 </project>
