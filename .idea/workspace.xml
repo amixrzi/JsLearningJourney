@@ -4,8 +4,9 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement promise consumption with then()">
+    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement promise chaining">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/16-Asynchronous/index.html" beforeDir="false" afterPath="$PROJECT_DIR$/16-Asynchronous/index.html" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/16-Asynchronous/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/16-Asynchronous/script.js" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -271,15 +272,7 @@
       <workItem from="1797099453940" duration="6465000" />
       <workItem from="1797140061494" duration="3070000" />
       <workItem from="1797447558537" duration="1940000" />
-      <workItem from="1797513159058" duration="4084000" />
-    </task>
-    <task id="LOCAL-00202" summary="Refactor navigation menu fade animation using bind">
-      <option name="closed" value="true" />
-      <created>1795032143767</created>
-      <option name="number" value="00202" />
-      <option name="presentableId" value="LOCAL-00202" />
-      <option name="project" value="LOCAL" />
-      <updated>1795032143767</updated>
+      <workItem from="1797513159058" duration="6916000" />
     </task>
     <task id="LOCAL-00203" summary="Implement sticky navigation">
       <option name="closed" value="true" />
@@ -665,7 +658,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797518165128</updated>
     </task>
-    <option name="localTasksCounter" value="251" />
+    <task id="LOCAL-00251" summary="Implement promise chaining">
+      <option name="closed" value="true" />
+      <created>1797519540745</created>
+      <option name="number" value="00251" />
+      <option name="presentableId" value="LOCAL-00251" />
+      <option name="project" value="LOCAL" />
+      <updated>1797519540745</updated>
+    </task>
+    <option name="localTasksCounter" value="252" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -683,7 +684,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Complete Challenge 3" />
     <MESSAGE value="Implement inheritance between ES6 classes" />
     <MESSAGE value="Implement inheritance between classes using Object.create" />
     <MESSAGE value="Implement another class example" />
@@ -708,6 +708,7 @@
     <MESSAGE value="Implement callback hell example" />
     <MESSAGE value="Implement promises and fetch API" />
     <MESSAGE value="Implement promise consumption with then()" />
-    <option name="LAST_COMMIT_MESSAGE" value="Implement promise consumption with then()" />
+    <MESSAGE value="Implement promise chaining" />
+    <option name="LAST_COMMIT_MESSAGE" value="Implement promise chaining" />
   </component>
 </project>
