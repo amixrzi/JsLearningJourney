@@ -120,9 +120,21 @@ setTimeout(() => {
 // };
 
 const getCountryData = function (country) {
+  // Country 1
   fetch(`https://countries.dev/alpha/${country}`)
     .then(response => response.json())
-    .then(data => renderCountry(data));
+    .then(data => {
+      renderCountry(data);
+      const neighbours = data.borders?.[0];
+      if (!neighbours) return;
+
+      // Country 2
+      return fetch(`https://countries.dev/alpha/${neighbours}`);
+    })
+    .then(response => response.json())
+    .then(data => {
+      renderCountry(data, 'neighbour');
+    });
 };
 
 getCountryData('ir');
