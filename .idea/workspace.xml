@@ -4,7 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement setup project and add starter files">
+    <list default="true" id="0bc2c491-3065-425a-90bc-91abf0d7dfa3" name="Changes" comment="Implement first AJAX call with XMLHttpRequest">
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/16-Asynchronous/script.js" beforeDir="false" afterPath="$PROJECT_DIR$/16-Asynchronous/script.js" afterDir="false" />
     </list>
@@ -270,15 +270,8 @@
       <workItem from="1796994922223" duration="5669000" />
       <workItem from="1797099453940" duration="6465000" />
       <workItem from="1797140061494" duration="3070000" />
-      <workItem from="1797447558537" duration="1387000" />
-    </task>
-    <task id="LOCAL-00198" summary="Implement DOM parent element traversal">
-      <option name="closed" value="true" />
-      <created>1794947133166</created>
-      <option name="number" value="00198" />
-      <option name="presentableId" value="LOCAL-00198" />
-      <option name="project" value="LOCAL" />
-      <updated>1794947133166</updated>
+      <workItem from="1797447558537" duration="1940000" />
+      <workItem from="1797513159058" duration="876000" />
     </task>
     <task id="LOCAL-00199" summary="Implement DOM sibling element traversal">
       <option name="closed" value="true" />
@@ -664,7 +657,15 @@
       <option name="project" value="LOCAL" />
       <updated>1797447714444</updated>
     </task>
-    <option name="localTasksCounter" value="247" />
+    <task id="LOCAL-00247" summary="Implement first AJAX call with XMLHttpRequest">
+      <option name="closed" value="true" />
+      <created>1797448986132</created>
+      <option name="number" value="00247" />
+      <option name="presentableId" value="LOCAL-00247" />
+      <option name="project" value="LOCAL" />
+      <updated>1797448986133</updated>
+    </task>
+    <option name="localTasksCounter" value="248" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -682,7 +683,6 @@
     </option>
   </component>
   <component name="VcsManagerConfiguration">
-    <MESSAGE value="Implement static methods" />
     <MESSAGE value="Implement Object.create" />
     <MESSAGE value="Complete Challenge 2" />
     <MESSAGE value="Implement inheritance between constructor functions" />
@@ -707,6 +707,7 @@
     <MESSAGE value="Fix workout click error before map loads" />
     <MESSAGE value="Clean up debug logs" />
     <MESSAGE value="Implement setup project and add starter files" />
-    <option name="LAST_COMMIT_MESSAGE" value="Implement setup project and add starter files" />
+    <MESSAGE value="Implement first AJAX call with XMLHttpRequest" />
+    <option name="LAST_COMMIT_MESSAGE" value="Implement first AJAX call with XMLHttpRequest" />
   </component>
 </project>

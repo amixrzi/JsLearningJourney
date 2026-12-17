@@ -10,7 +10,7 @@ const countriesContainer = document.querySelector('.countries');
 // https://api.bigdatacloud.net/data/reverse-geocode-client?latitude=${lat}&longitude=${lng}
 
 ///////////////////////////////////////
-const getCountryData = function (country) {
+/* const getCountryData = function (country) {
   const request = new XMLHttpRequest();
 
   request.open('GET', `https://countries.dev/alpha/${country}`);
@@ -38,4 +38,67 @@ const getCountryData = function (country) {
 getCountryData('pt');
 getCountryData('no');
 getCountryData('ir');
-getCountryData('usa');
+getCountryData('usa'); */
+
+///////////////////////////////////////
+const renderCountry = function (data, className = '') {
+  const html = `
+        <article class="country ${className}">
+          <img class="country__img" src="${data.flags.svg}" />
+          <div class="country__data">
+            <h3 class="country__name">${data.name}</h3>
+            <h4 class="country__region">${data.region}</h4>
+            <p class="country__row"><span>👫</span>${(+data.population / 1000000).toFixed(1)}</p>
+            <p class="country__row"><span>🗣️</span>${data.languages[0].name}</p>
+            <p class="country__row"><span>💰</span>${data.currencies[0].name}</p>
+          </div>
+        </article>
+  `;
+
+  countriesContainer.insertAdjacentHTML('beforeend', html);
+  countriesContainer.style.opacity = '1';
+};
+
+const getCountryAndNeighbour = function (country) {
+  // AJAX call country 1
+  const request = new XMLHttpRequest();
+  request.open('GET', `https://countries.dev/alpha/${country}`);
+  request.send();
+
+  request.addEventListener('load', function () {
+    const data = JSON.parse(request.responseText);
+    console.log(data);
+
+    // Render country 1
+    renderCountry(data);
+
+    // Get neighbour
+    const neighbour = data.borders?.[0];
+
+    if (!neighbour) return;
+
+    const request2 = new XMLHttpRequest();
+    request2.open('GET', `https://countries.dev/alpha/${neighbour}`);
+    request2.send();
+    request2.addEventListener('load', function () {
+      const data2 = JSON.parse(request2.responseText);
+      console.log(data2);
+      renderCountry(data2, 'neighbour');
+    });
+  });
+};
+
+getCountryAndNeighbour('ir');
+
+setTimeout(() => {
+  console.log(`1 seconde passed`);
+  setTimeout(() => {
+    console.log(`2 seconde passed`);
+    setTimeout(() => {
+      console.log(`3 seconde passed`);
+      setTimeout(() => {
+        console.log(`4 seconde passed`);
+      }, 1000);
+    }, 1000);
+  }, 100);
+}, 1000);
