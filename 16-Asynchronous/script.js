@@ -41,7 +41,9 @@ getCountryData('ir');
 getCountryData('usa'); */
 
 ///////////////////////////////////////
-const renderCountry = function (data, className = '') {
+// Welcome to Callback Hell
+
+/* const renderCountry = function (data, className = '') {
   const html = `
         <article class="country ${className}">
           <img class="country__img" src="${data.flags.svg}" />
@@ -101,4 +103,8 @@ setTimeout(() => {
       }, 1000);
     }, 1000);
   }, 100);
-}, 1000);
+}, 1000);*/
+
+///////////////////////////////////////
+const request = fetch('https://countries.dev/alpha/ir');
+console.log(request);
