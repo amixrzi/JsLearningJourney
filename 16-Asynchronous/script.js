@@ -26,6 +26,14 @@ const renderError = function (msg) {
   // countriesContainer.style.opacity = '1';
 };
 
+const getJSON = function (url, errorMsg = 'Something went wrong') {
+  return fetch(url).then(response => {
+    if (!response.ok) throw new Error(`${errorMsg} (${response.status})`);
+
+    return response.json();
+  });
+};
+
 // NEW COUNTRIES API URL (use instead of the URL shown in videos):
 // https://restcountries.com/v2/name/portugal
 
@@ -111,6 +119,10 @@ setTimeout(() => {
 }, 1000);*/
 
 ///////////////////////////////////////
+// Consuming Promises
+// Chaining Promises
+// Handling Rejected Promises
+// Throwing Errors Manually
 
 // const getCountryData = function (country) {
 //   fetch(`https://countries.dev/alpha/${country}`)
@@ -124,19 +136,45 @@ setTimeout(() => {
 //     });
 // };
 
+// const getCountryData = function (country) {
+//   // Country 1
+//   fetch(`https://countries.dev/alpha/${country}`)
+//     .then(response => response.json())
+//     .then(data => {
+//       renderCountry(data);
+//       const neighbours = data.borders?.[0];
+//       if (!neighbours) return;
+//
+//       // Country 2
+//       return fetch(`https://countries.dev/alpha/${neighbours}`);
+//     })
+//     .then(response => response.json())
+//     .then(data => renderCountry(data, 'neighbour'))
+//     .catch(err => {
+//       console.error(`${err} 💥💥💥`);
+//       renderError(`Something went wrong 💥💥 ${err.message}. Try again`);
+//     })
+//     .finally(() => (countriesContainer.style.opacity = '1'));
+// };
+//
+// btn.addEventListener('click', function () {
+//   getCountryData('ir');
+// });
+
 const getCountryData = function (country) {
   // Country 1
-  fetch(`https://countries.dev/alpha/${country}`)
-    .then(response => response.json())
+  getJSON(`https://countries.dev/alpha/${country}`, 'Country not found')
     .then(data => {
       renderCountry(data);
       const neighbours = data.borders?.[0];
-      if (!neighbours) return;
+      if (!neighbours) throw new Error('NO neighbour found!');
 
       // Country 2
-      return fetch(`https://countries.dev/alpha/${neighbours}`);
+      return getJSON(
+        `https://countries.dev/alpha/${neighbours}`,
+        'Country not found',
+      );
     })
-    .then(response => response.json())
     .then(data => renderCountry(data, 'neighbour'))
     .catch(err => {
       console.error(`${err} 💥💥💥`);
@@ -148,3 +186,5 @@ const getCountryData = function (country) {
 btn.addEventListener('click', function () {
   getCountryData('ir');
 });
+
+// getCountryData('mcidncos');
